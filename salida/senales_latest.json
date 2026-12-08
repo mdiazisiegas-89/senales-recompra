@@ -1,8 +1,8 @@
 {
-  "snapshot_id": "b85bf8d4a7e2",
+  "snapshot_id": "ac7b041c702d",
   "version_script": "2.0.1",
-  "generado_utc": "2026-12-07T07:44:05Z",
-  "valido_hasta_utc": "2026-12-08T19:44:05Z",
+  "generado_utc": "2026-12-08T01:56:20Z",
+  "valido_hasta_utc": "2026-12-09T13:56:20Z",
   "estado": "OK",
   "fallos_criticos": [],
   "fallos": [],
@@ -12,39 +12,19 @@
   "aviso": "Solo datos y condiciones objetivas. Lo que no aparece es SIN DATO. En cada condición sin evaluar, sin_dato_motivo dice si es sin_fuente (no cuenta) o fuente_caida (cuenta como no cumplida). 'activa' aplica la sección 3 de la política v1.1.",
   "ultimo_domingo_cerrado": "2026-12-06",
   "cambios_desde_archivo_anterior": {
-    "archivo_anterior_snapshot": "c3d85f3f3065",
-    "archivo_anterior_generado": "2026-12-06T10:25:41Z",
+    "archivo_anterior_snapshot": "b85bf8d4a7e2",
+    "archivo_anterior_generado": "2026-12-07T07:44:05Z",
     "condiciones_cambiadas": [
       {
-        "clave": "btc.suelo.validado",
-        "antes": true,
-        "ahora": false
-      },
-      {
-        "clave": "btc.suelo.fecha_minimo",
-        "antes": "2026-06-28",
-        "ahora": "2026-12-06"
-      },
-      {
-        "clave": "sol.suelo.validado",
-        "antes": true,
-        "ahora": false
-      },
-      {
-        "clave": "sol.suelo.fecha_minimo",
-        "antes": "2026-06-07",
-        "ahora": "2026-12-06"
-      },
-      {
-        "clave": "pausa_sistema_activa",
+        "clave": "btc.derivados.open interest desplomado en 30 días",
         "antes": false,
         "ahora": true
       }
     ]
   },
   "cambios_desde_hace_7_dias": {
-    "archivo_anterior_snapshot": "96e92dc11353",
-    "archivo_anterior_generado": "2026-11-30T06:22:02Z",
+    "archivo_anterior_snapshot": "30f137919365",
+    "archivo_anterior_generado": "2026-12-01T07:23:15Z",
     "condiciones_cambiadas": [
       {
         "clave": "btc.valoracion.precio bajo realized price (mismo hecho que MVRV Z < 0 y NUPL < 0)",
@@ -54,7 +34,7 @@
       {
         "clave": "btc.derivados.open interest desplomado en 30 días",
         "antes": null,
-        "ahora": false
+        "ahora": true
       },
       {
         "clave": "btc.suelo.validado",
@@ -145,8 +125,8 @@
   "atribucion": "Datos de red y precio: Coin Metrics Community (CC BY-NC 4.0). También DefiLlama, FRED, alternative.me, Hyperliquid, Kraken y BGeometrics.",
   "btc": {
     "resumen": {
-      "precio_referencia_usd": 46334.58,
-      "precio_referencia_fecha": "2026-12-06",
+      "precio_referencia_usd": 47682.12,
+      "precio_referencia_fecha": "2026-12-07",
       "dato_diario_al_dia": true,
       "cierre_semanal_usd": 46334.58,
       "cierre_semanal_fecha": "2026-12-06",
@@ -155,7 +135,7 @@
       "familias_cumplidas_de_medibles": {
         "valoracion": "3/3",
         "capitulacion": "2/3",
-        "derivados": "0/2",
+        "derivados": "1/2",
         "sentimiento": "1/1",
         "confirmacion": "0/3"
       },
@@ -173,21 +153,21 @@
       "confirmacion_semanas_seguidas_activa": 0
     },
     "tendencia": {
-      "fecha_ultimo_dato": "2026-12-06",
+      "fecha_ultimo_dato": "2026-12-07",
       "fecha_ultimo_cierre_semanal": "2026-12-06",
-      "precio_referencia_usd": 46334.58,
+      "precio_referencia_usd": 47682.12,
       "cierre_semanal_usd": 46334.58,
       "var_semanal_pct": -22.36,
-      "var_7d_pct": -22.36,
-      "var_30d_pct": -38.89,
-      "sma50d": 69109.93,
-      "sma200d": 70690.32,
+      "var_7d_pct": -19.98,
+      "var_30d_pct": -37.03,
+      "sma50d": 68424.87,
+      "sma200d": 70540.76,
       "sma50d_sobre_sma200d": false,
       "sma20w": 72597.14,
       "ema21w": 70458.82,
       "sma200w": 68455.41,
       "cierre_sobre_sma20w": false,
-      "rsi14_diario": 22.27,
+      "rsi14_diario": 26.31,
       "rsi14_semanal": 26.36,
       "macd_semanal": -3688.8,
       "macd_semanal_senal": -674.29,
@@ -267,7 +247,7 @@
         "2024-12-31": 93389.73,
         "2025-12-31": 87516.98
       },
-      "precio_kraken_contraste_usd": 47824.2
+      "precio_kraken_contraste_usd": 46784.9
     },
     "ciclo": {
       "maximo_cierre_semanal_usd": 123523.77,
@@ -300,33 +280,33 @@
       "nupl": -0.117097,
       "puell": 0.619477,
       "hash_ribbons_30_bajo_60": true,
-      "hash_ribbons_dias_en_estado": 12,
-      "lth_sopr": 0.7761,
-      "lth_sopr_fecha": "2026-11-30",
+      "hash_ribbons_dias_en_estado": 13,
+      "lth_sopr": 0.7301,
+      "lth_sopr_fecha": "2026-12-01",
       "realized_fuente": "Coin Metrics CapMVRVCur"
     },
     "derivados": {
-      "funding_medio_7d_pct_hora": 0.001001,
-      "funding_medio_7d_anualizado_pct": 8.8,
-      "funding_medio_14d_pct_hora": 0.000696,
-      "horas_funding_negativo_7d": 13,
-      "open_interest_usd": 2354979641.0,
-      "volumen_24h_usd": 4514427132.0,
-      "oi_var_7d_pct": 9.34,
-      "oi_var_30d_pct": -25.75,
+      "funding_medio_7d_pct_hora": 0.001016,
+      "funding_medio_7d_anualizado_pct": 8.9,
+      "funding_medio_14d_pct_hora": 0.000674,
+      "horas_funding_negativo_7d": 12,
+      "open_interest_usd": 2192837019.0,
+      "volumen_24h_usd": 4919538172.0,
+      "oi_var_7d_pct": -0.19,
+      "oi_var_30d_pct": -31.43,
       "fuente": "Hyperliquid (un solo mercado, no agregado)"
     },
     "fundamentales": {
       "comisiones_media_7d_usd": 276823.0,
       "comisiones_var_vs_30d_previos_pct": 36.74,
       "comisiones_fuente": "DefiLlama red bitcoin",
-      "mcap_usd": 961996098094.0,
-      "fdv_usd": 961996098094.0,
+      "mcap_usd": 942705175603.0,
+      "fdv_usd": 942705175603.0,
       "oferta_circulante": 20119925.0,
       "fdv_sobre_mcap": 1.0,
-      "mcap_var_30d_pct": -36.91,
+      "mcap_var_30d_pct": -38.21,
       "valoracion_base": "comisiones de red (sin emisión)",
-      "mcap_sobre_base_anualizada": 9520.9,
+      "mcap_sobre_base_anualizada": 9330.0,
       "mcap_sobre_base_percentil_365d": 0.3,
       "mcap_sobre_base_min_365d": 9033.4,
       "mcap_sobre_base_max_365d": 25376.0,
@@ -381,7 +361,7 @@
         ]
       },
       "derivados": {
-        "cumplidas": 0,
+        "cumplidas": 1,
         "medibles": 2,
         "con_fuente": 2,
         "total": 3,
@@ -395,7 +375,7 @@
           },
           {
             "condicion": "open interest desplomado en 30 días",
-            "cumple": false
+            "cumple": true
           },
           {
             "condicion": "grandes liquidaciones de largos",
@@ -791,8 +771,8 @@
   },
   "sol": {
     "resumen": {
-      "precio_referencia_usd": 61.04,
-      "precio_referencia_fecha": "2026-12-06",
+      "precio_referencia_usd": 59.35,
+      "precio_referencia_fecha": "2026-12-07",
       "dato_diario_al_dia": true,
       "cierre_semanal_usd": 61.04,
       "cierre_semanal_fecha": "2026-12-06",
@@ -818,21 +798,21 @@
       "rebote_desde_minimo_pct": 0.0
     },
     "tendencia": {
-      "fecha_ultimo_dato": "2026-12-06",
+      "fecha_ultimo_dato": "2026-12-07",
       "fecha_ultimo_cierre_semanal": "2026-12-06",
-      "precio_referencia_usd": 61.04,
+      "precio_referencia_usd": 59.35,
       "cierre_semanal_usd": 61.04,
       "var_semanal_pct": -13.92,
-      "var_7d_pct": -13.92,
-      "var_30d_pct": -32.23,
-      "sma50d": 83.3,
-      "sma200d": 86.77,
+      "var_7d_pct": -18.09,
+      "var_30d_pct": -33.68,
+      "sma50d": 82.4,
+      "sma200d": 86.63,
       "sma50d_sobre_sma200d": false,
       "sma20w": 91.56,
       "ema21w": 87.83,
       "sma200w": 114.51,
       "cierre_sobre_sma20w": false,
-      "rsi14_diario": 31.24,
+      "rsi14_diario": 29.61,
       "rsi14_semanal": 33.02,
       "macd_semanal": -5.64,
       "macd_semanal_senal": -1.47,
@@ -908,7 +888,7 @@
         "2024-12-31": 189.36,
         "2025-12-31": 124.58
       },
-      "precio_kraken_contraste_usd": 61.67
+      "precio_kraken_contraste_usd": 59.07
     },
     "ciclo": {
       "maximo_cierre_semanal_usd": 253.53,
@@ -933,45 +913,45 @@
       "suelo_perdido_usd": 66.2
     },
     "ratio_sol_btc": {
-      "ratio_sol_btc": 0.00131736864,
-      "percentil_52s": 76.1,
+      "ratio_sol_btc": 0.00124480379,
+      "percentil_52s": 54.7,
       "minimo_52s": 0.00102131207,
       "maximo_52s": 0.00153378805
     },
     "derivados": {
-      "funding_medio_7d_pct_hora": 0.000566,
-      "funding_medio_7d_anualizado_pct": 5.0,
-      "funding_medio_14d_pct_hora": 0.000459,
-      "horas_funding_negativo_7d": 39,
-      "open_interest_usd": 270505045.0,
-      "volumen_24h_usd": 241195495.0,
-      "oi_var_7d_pct": -5.8,
-      "oi_var_30d_pct": -46.4,
+      "funding_medio_7d_pct_hora": 0.000499,
+      "funding_medio_7d_anualizado_pct": 4.4,
+      "funding_medio_14d_pct_hora": 0.000482,
+      "horas_funding_negativo_7d": 42,
+      "open_interest_usd": 249594865.0,
+      "volumen_24h_usd": 295908344.0,
+      "oi_var_7d_pct": -12.64,
+      "oi_var_30d_pct": -49.75,
       "fuente": "Hyperliquid (un solo mercado, no agregado)"
     },
     "fundamentales": {
-      "tvl_usd": 3989844086.0,
-      "tvl_fecha": "2026-12-06",
-      "tvl_usd_var_90d_pct": -33.06,
-      "tvl_en_sol_var_90d_pct": 13.84,
+      "tvl_usd": 4131570393.0,
+      "tvl_fecha": "2026-12-07",
+      "tvl_usd_var_90d_pct": -30.3,
+      "tvl_en_sol_var_90d_pct": 21.38,
       "fees_media_7d_usd": 377249.0,
       "fees_var_vs_30d_previos_pct": -9.95,
       "fees_fuente": "DefiLlama red solana",
       "ingresos_red_media_7d_usd": 28393.0,
       "ingresos_red_var_vs_30d_previos_pct": -10.85,
       "ingresos_red_fuente": "DefiLlama red solana",
-      "fees_apps_ecosistema_media_7d_usd": 7528038.0,
-      "fees_apps_ecosistema_var_vs_30d_previos_pct": -11.17,
-      "stablecoins_solana_usd": 12355435590.0,
-      "stablecoins_solana_var_30d_pct": -14.39,
-      "mcap_usd": 36585516627.0,
-      "fdv_usd": 39362898296.0,
-      "oferta_circulante": 593756531.0,
+      "fees_apps_ecosistema_media_7d_usd": 7692294.0,
+      "fees_apps_ecosistema_var_vs_30d_previos_pct": -9.34,
+      "stablecoins_solana_usd": 13310481064.0,
+      "stablecoins_solana_var_30d_pct": -8.36,
+      "mcap_usd": 35072471634.0,
+      "fdv_usd": 37735083373.0,
+      "oferta_circulante": 593811449.0,
       "fdv_sobre_mcap": 1.08,
-      "mcap_var_30d_pct": -30.99,
+      "mcap_var_30d_pct": -33.68,
       "valoracion_base": "comisiones de red",
-      "mcap_sobre_base_anualizada": 265.7,
-      "mcap_sobre_base_percentil_365d": 59.2,
+      "mcap_sobre_base_anualizada": 254.7,
+      "mcap_sobre_base_percentil_365d": 53.6,
       "mcap_sobre_base_min_365d": 138.3,
       "mcap_sobre_base_max_365d": 377.8,
       "mercado_fuente": "CoinGecko"
@@ -1431,21 +1411,21 @@
   },
   "macro": {
     "tipo_real_10a_pct": {
-      "valor": 2.95,
-      "fecha": "2026-12-03",
-      "var_30d_pct": 11.32,
+      "valor": 2.9,
+      "fecha": "2026-12-04",
+      "var_30d_pct": 9.85,
       "fuente": "FRED DFII10"
     },
     "bono_10a_pct": {
-      "valor": 5.08,
-      "fecha": "2026-12-03",
-      "var_30d_pct": 2.63,
+      "valor": 5.01,
+      "fecha": "2026-12-04",
+      "var_30d_pct": 2.24,
       "fuente": "FRED DGS10"
     },
     "dolar_amplio_fed_no_es_dxy": {
-      "valor": 123.99,
-      "fecha": "2026-11-27",
-      "var_30d_pct": 1.76,
+      "valor": 124.59,
+      "fecha": "2026-12-04",
+      "var_30d_pct": 2.63,
       "fuente": "FRED DTWEXBGS"
     },
     "m2_eeuu_no_es_global_mm_usd": {
@@ -1455,17 +1435,17 @@
       "fuente": "FRED WM2NS"
     },
     "stablecoins_total_usd": {
-      "valor": 278561232780.0,
-      "fecha": "2026-12-07",
-      "var_30d_pct": -4.0,
-      "var_90d_pct": -7.04,
+      "valor": 279405197744.0,
+      "fecha": "2026-12-08",
+      "var_30d_pct": -3.73,
+      "var_90d_pct": -6.85,
       "fuente": "DefiLlama"
     }
   },
   "sentimiento": {
-    "valor": 6.0,
-    "fecha": "2026-12-07",
-    "dias_seguidos_miedo_extremo": 25,
+    "valor": 7.0,
+    "fecha": "2026-12-08",
+    "dias_seguidos_miedo_extremo": 26,
     "fuente": "alternative.me"
   },
   "pausa_sistema": {
@@ -1480,23 +1460,23 @@
       "fuente_precio": "Hyperliquid, perpetuo (no es precio spot)",
       "primer_dato": "2023-05-03",
       "resumen": {
-        "precio_referencia_usd": 0.58698,
-        "precio_referencia_fecha": "2026-12-06",
+        "precio_referencia_usd": 0.58879,
+        "precio_referencia_fecha": "2026-12-07",
         "dato_diario_al_dia": true,
         "cierre_semanal_usd": 0.58698,
         "cierre_semanal_fecha": "2026-12-06",
         "familias_cumplidas_de_medibles": {
           "valoracion_relativa": "2/4",
-          "actividad": "1/2",
+          "actividad": "2/2",
           "riesgo_oferta": "1/1"
         },
         "familias_activas": {
           "valoracion_relativa": true,
-          "actividad": false,
+          "actividad": true,
           "riesgo_oferta": true
         },
         "techo_ratio_btc": {
-          "percentil_52s": 54.1,
+          "percentil_52s": 50.3,
           "umbral": 80,
           "supera": false
         },
@@ -1505,21 +1485,21 @@
         "rebote_desde_minimo_pct": 0.0
       },
       "tendencia": {
-        "fecha_ultimo_dato": "2026-12-06",
+        "fecha_ultimo_dato": "2026-12-07",
         "fecha_ultimo_cierre_semanal": "2026-12-06",
-        "precio_referencia_usd": 0.58698,
+        "precio_referencia_usd": 0.58879,
         "cierre_semanal_usd": 0.58698,
         "var_semanal_pct": -10.59,
-        "var_7d_pct": -10.59,
-        "var_30d_pct": -32.41,
-        "sma50d": 0.7931,
-        "sma200d": 0.81465,
+        "var_7d_pct": -12.12,
+        "var_30d_pct": -31.25,
+        "sma50d": 0.78494,
+        "sma200d": 0.81198,
         "sma50d_sobre_sma200d": false,
         "sma20w": 0.83117,
         "ema21w": 0.83846,
         "sma200w": null,
         "cierre_sobre_sma20w": false,
-        "rsi14_diario": 31.81,
+        "rsi14_diario": 32.24,
         "rsi14_semanal": 37.78,
         "macd_semanal": -0.083382,
         "macd_semanal_senal": -0.063892,
@@ -1592,7 +1572,7 @@
           "2024-12-31": 4.12,
           "2025-12-31": 1.4
         },
-        "precio_spot_contraste_usd": 0.5964,
+        "precio_spot_contraste_usd": 0.5887,
         "precio_spot_contraste_fuente": "Kraken"
       },
       "ciclo": {
@@ -1605,17 +1585,17 @@
         "rebote_desde_minimo_pct": 0.0
       },
       "ratio_btc": {
-        "ratio_btc": 1.266829224066e-05,
-        "percentil_52s": 54.1,
-        "percentil_desde_listado": 17.0,
+        "ratio_btc": 1.23482342174e-05,
+        "percentil_52s": 50.3,
+        "percentil_desde_listado": 15.6,
         "minimo_52s": 9.07291618781e-06,
         "maximo_52s": 2.034640133263e-05
       },
       "fundamentales": {
-        "tvl_usd": 288965483.0,
-        "tvl_fecha": "2026-12-06",
-        "tvl_usd_var_90d_pct": -39.82,
-        "tvl_nativo_var_90d_pct": -16.08,
+        "tvl_usd": 318190164.0,
+        "tvl_fecha": "2026-12-07",
+        "tvl_usd_var_90d_pct": -33.31,
+        "tvl_nativo_var_90d_pct": -8.08,
         "tvl_fuente": "DefiLlama Sui",
         "fees_media_7d_usd": 10274.0,
         "fees_var_vs_30d_previos_pct": 202.78,
@@ -1623,16 +1603,16 @@
         "ingresos_media_7d_usd": 31.0,
         "ingresos_var_vs_30d_previos_pct": 2.63,
         "ingresos_fuente": "DefiLlama red sui",
-        "fees_apps_ecosistema_media_7d_usd": 122808.0,
-        "fees_apps_ecosistema_var_vs_30d_previos_pct": 22.52,
-        "mcap_usd": 2475845971.0,
-        "fdv_usd": 5952067040.0,
+        "fees_apps_ecosistema_media_7d_usd": 123594.0,
+        "fees_apps_ecosistema_var_vs_30d_previos_pct": 22.96,
+        "mcap_usd": 2449529704.0,
+        "fdv_usd": 5888801318.0,
         "oferta_circulante": 4159640599.0,
         "fdv_sobre_mcap": 2.4,
-        "mcap_var_30d_pct": -30.36,
+        "mcap_var_30d_pct": -30.55,
         "valoracion_base": "comisiones de red",
-        "mcap_sobre_base_anualizada": 660.2,
-        "mcap_sobre_base_percentil_365d": 0.6,
+        "mcap_sobre_base_anualizada": 653.2,
+        "mcap_sobre_base_percentil_365d": 0.3,
         "mcap_sobre_base_min_365d": 615.7,
         "mcap_sobre_base_max_365d": 4381.6,
         "mercado_fuente": "CoinGecko"
@@ -1670,12 +1650,12 @@
           "cumplidas_sin_tope": 3
         },
         "actividad": {
-          "cumplidas": 1,
+          "cumplidas": 2,
           "medibles": 2,
           "con_fuente": 2,
           "total": 2,
           "necesarias_para_activa": 2,
-          "activa": false,
+          "activa": true,
           "base_debil": false,
           "condiciones": [
             {
@@ -1684,7 +1664,7 @@
             },
             {
               "condicion": "TVL en unidades nativas estable a 90 días",
-              "cumple": false
+              "cumple": true
             }
           ]
         },
@@ -1705,14 +1685,14 @@
         }
       },
       "derivados": {
-        "funding_medio_7d_pct_hora": -0.001122,
-        "funding_medio_7d_anualizado_pct": -9.8,
-        "funding_medio_14d_pct_hora": -0.000649,
-        "horas_funding_negativo_7d": 110,
-        "open_interest_usd": 13436572.0,
-        "volumen_24h_usd": 10194975.0,
-        "oi_var_7d_pct": -12.75,
-        "oi_var_30d_pct": -53.71,
+        "funding_medio_7d_pct_hora": -0.001222,
+        "funding_medio_7d_anualizado_pct": -10.7,
+        "funding_medio_14d_pct_hora": -0.00064,
+        "horas_funding_negativo_7d": 119,
+        "open_interest_usd": 13294887.0,
+        "volumen_24h_usd": 6285923.0,
+        "oi_var_7d_pct": -18.47,
+        "oi_var_30d_pct": -52.04,
         "fuente": "Hyperliquid (un solo mercado, no agregado)"
       }
     },
@@ -1720,8 +1700,8 @@
       "fuente_precio": "Hyperliquid, perpetuo (no es precio spot)",
       "primer_dato": "2024-12-05",
       "resumen": {
-        "precio_referencia_usd": 62.4,
-        "precio_referencia_fecha": "2026-12-06",
+        "precio_referencia_usd": 57.77,
+        "precio_referencia_fecha": "2026-12-07",
         "dato_diario_al_dia": true,
         "cierre_semanal_usd": 62.4,
         "cierre_semanal_fecha": "2026-12-06",
@@ -1736,7 +1716,7 @@
           "riesgo_oferta": true
         },
         "techo_ratio_btc": {
-          "percentil_52s": 99.5,
+          "percentil_52s": 98.9,
           "umbral": 80,
           "supera": true
         },
@@ -1745,21 +1725,21 @@
         "rebote_desde_minimo_pct": 0.0
       },
       "tendencia": {
-        "fecha_ultimo_dato": "2026-12-06",
+        "fecha_ultimo_dato": "2026-12-07",
         "fecha_ultimo_cierre_semanal": "2026-12-06",
-        "precio_referencia_usd": 62.4,
+        "precio_referencia_usd": 57.77,
         "cierre_semanal_usd": 62.4,
         "var_semanal_pct": -5.34,
-        "var_7d_pct": -5.34,
-        "var_30d_pct": -20.5,
-        "sma50d": 72.46,
+        "var_7d_pct": -15.1,
+        "var_30d_pct": -25.68,
+        "sma50d": 72.04,
         "sma200d": 71.36,
         "sma50d_sobre_sma200d": true,
         "sma20w": 74.5,
         "ema21w": 71.09,
         "sma200w": null,
         "cierre_sobre_sma20w": false,
-        "rsi14_diario": 42.82,
+        "rsi14_diario": 36.89,
         "rsi14_semanal": 45.9,
         "macd_semanal": 2.76,
         "macd_semanal_senal": 6.42,
@@ -1831,7 +1811,7 @@
           "2024-12-31": 24.06,
           "2025-12-31": 25.45
         },
-        "precio_spot_contraste_usd": 62.19,
+        "precio_spot_contraste_usd": 57.96,
         "precio_spot_contraste_fuente": "Hyperliquid spot"
       },
       "ciclo": {
@@ -1844,17 +1824,17 @@
         "rebote_desde_minimo_pct": 0.0
       },
       "ratio_btc": {
-        "ratio_btc": 0.001346726354931,
-        "percentil_52s": 99.5,
-        "percentil_desde_listado": 99.7,
+        "ratio_btc": 0.001211607172689,
+        "percentil_52s": 98.9,
+        "percentil_desde_listado": 99.5,
         "minimo_52s": 0.0002377472471846,
         "maximo_52s": 0.001373768922523
       },
       "fundamentales": {
-        "tvl_usd": 2115628618.0,
-        "tvl_fecha": "2026-12-06",
-        "tvl_usd_var_90d_pct": 38.15,
-        "tvl_nativo_var_90d_pct": 88.57,
+        "tvl_usd": 2144371906.0,
+        "tvl_fecha": "2026-12-07",
+        "tvl_usd_var_90d_pct": 43.89,
+        "tvl_nativo_var_90d_pct": 112.0,
         "tvl_fuente": "DefiLlama Hyperliquid L1",
         "fees_media_7d_usd": 5840380.0,
         "fees_var_vs_30d_previos_pct": 79.1,
@@ -1862,14 +1842,14 @@
         "ingresos_media_7d_usd": 4514571.0,
         "ingresos_var_vs_30d_previos_pct": 80.47,
         "ingresos_fuente": "DefiLlama protocolo hyperliquid-perps",
-        "mcap_usd": 14804872688.0,
-        "fdv_usd": 59182010099.0,
+        "mcap_usd": 13774938983.0,
+        "fdv_usd": 55064882705.0,
         "oferta_circulante": 237577640.0,
         "fdv_sobre_mcap": 4.0,
-        "mcap_var_30d_pct": -20.35,
+        "mcap_var_30d_pct": -25.79,
         "valoracion_base": "ingresos del protocolo",
-        "mcap_sobre_base_anualizada": 9.0,
-        "mcap_sobre_base_percentil_365d": 5.0,
+        "mcap_sobre_base_anualizada": 8.4,
+        "mcap_sobre_base_percentil_365d": 3.9,
         "mcap_sobre_base_min_365d": 6.0,
         "mcap_sobre_base_max_365d": 42.4,
         "mercado_fuente": "CoinGecko"
@@ -1941,14 +1921,14 @@
         }
       },
       "derivados": {
-        "funding_medio_7d_pct_hora": 0.001241,
+        "funding_medio_7d_pct_hora": 0.001247,
         "funding_medio_7d_anualizado_pct": 10.9,
-        "funding_medio_14d_pct_hora": 0.00109,
-        "horas_funding_negativo_7d": 12,
-        "open_interest_usd": 1177165156.0,
-        "volumen_24h_usd": 381028578.0,
-        "oi_var_7d_pct": -7.82,
-        "oi_var_30d_pct": -32.19,
+        "funding_medio_14d_pct_hora": 0.001108,
+        "horas_funding_negativo_7d": 11,
+        "open_interest_usd": 1090969169.0,
+        "volumen_24h_usd": 512720097.0,
+        "oi_var_7d_pct": -16.29,
+        "oi_var_30d_pct": -36.6,
         "fuente": "Hyperliquid (un solo mercado, no agregado)"
       }
     },
@@ -1956,8 +1936,8 @@
       "fuente_precio": "Hyperliquid, perpetuo (no es precio spot)",
       "primer_dato": "2025-07-10",
       "resumen": {
-        "precio_referencia_usd": 0.002369,
-        "precio_referencia_fecha": "2026-12-06",
+        "precio_referencia_usd": 0.002326,
+        "precio_referencia_fecha": "2026-12-07",
         "dato_diario_al_dia": true,
         "cierre_semanal_usd": 0.002369,
         "cierre_semanal_fecha": "2026-12-06",
@@ -1972,30 +1952,30 @@
           "riesgo_oferta": true
         },
         "techo_ratio_btc": {
-          "percentil_52s": 82.4,
+          "percentil_52s": 78.8,
           "umbral": 80,
-          "supera": true
+          "supera": false
         },
         "semanas_desde_maximo": 64,
         "caida_desde_maximo_pct": -70.48,
         "rebote_desde_minimo_pct": 64.74
       },
       "tendencia": {
-        "fecha_ultimo_dato": "2026-12-06",
+        "fecha_ultimo_dato": "2026-12-07",
         "fecha_ultimo_cierre_semanal": "2026-12-06",
-        "precio_referencia_usd": 0.002369,
+        "precio_referencia_usd": 0.002326,
         "cierre_semanal_usd": 0.002369,
         "var_semanal_pct": -11.27,
-        "var_7d_pct": -11.27,
-        "var_30d_pct": -39.5,
-        "sma50d": 0.0034172,
-        "sma200d": 0.0030672,
+        "var_7d_pct": -17.17,
+        "var_30d_pct": -37.49,
+        "sma50d": 0.0033804,
+        "sma200d": 0.0030698,
         "sma50d_sobre_sma200d": true,
         "sma20w": 0.0037465,
         "ema21w": 0.0033785,
         "sma200w": null,
         "cierre_sobre_sma20w": false,
-        "rsi14_diario": 37.05,
+        "rsi14_diario": 36.18,
         "rsi14_semanal": 41.95,
         "macd_semanal": 7.1131e-05,
         "macd_semanal_senal": 0.00036255,
@@ -2059,7 +2039,7 @@
         "ultimos_10_cierres_anuales": {
           "2025-12-31": 0.001914
         },
-        "precio_spot_contraste_usd": 0.002389,
+        "precio_spot_contraste_usd": 0.002318,
         "precio_spot_contraste_fuente": "Kraken"
       },
       "ciclo": {
@@ -2072,9 +2052,9 @@
         "rebote_desde_minimo_pct": 64.74
       },
       "ratio_btc": {
-        "ratio_btc": 5.112812075051e-08,
-        "percentil_52s": 82.4,
-        "percentil_desde_listado": 83.1,
+        "ratio_btc": 4.878138689461e-08,
+        "percentil_52s": 78.8,
+        "percentil_desde_listado": 79.3,
         "minimo_52s": 1.981320105183e-08,
         "maximo_52s": 7.542694925441e-08
       },
@@ -2085,14 +2065,14 @@
         "ingresos_media_7d_usd": 803856.0,
         "ingresos_var_vs_30d_previos_pct": -13.15,
         "ingresos_fuente": "DefiLlama protocolo pump.fun",
-        "mcap_usd": 835757753.0,
-        "fdv_usd": 1951190101.0,
-        "oferta_circulante": 350552165683.0,
-        "fdv_sobre_mcap": 2.33,
-        "mcap_var_30d_pct": -51.97,
+        "mcap_usd": 811536141.0,
+        "fdv_usd": 1895045157.0,
+        "oferta_circulante": 350421554134.0,
+        "fdv_sobre_mcap": 2.34,
+        "mcap_var_30d_pct": -52.06,
         "valoracion_base": "ingresos del protocolo",
         "mcap_sobre_base_anualizada": 2.8,
-        "mcap_sobre_base_percentil_365d": 75.2,
+        "mcap_sobre_base_percentil_365d": 73.8,
         "mcap_sobre_base_min_365d": 1.2,
         "mcap_sobre_base_max_365d": 4.1,
         "mercado_fuente": "CoinGecko"
@@ -2166,14 +2146,14 @@
         }
       },
       "derivados": {
-        "funding_medio_7d_pct_hora": 0.001084,
+        "funding_medio_7d_pct_hora": 0.00108,
         "funding_medio_7d_anualizado_pct": 9.5,
-        "funding_medio_14d_pct_hora": 0.00091,
+        "funding_medio_14d_pct_hora": 0.000933,
         "horas_funding_negativo_7d": 10,
-        "open_interest_usd": 38615597.0,
-        "volumen_24h_usd": 8681125.0,
-        "oi_var_7d_pct": -15.02,
-        "oi_var_30d_pct": -51.76,
+        "open_interest_usd": 37150278.0,
+        "volumen_24h_usd": 7859121.0,
+        "oi_var_7d_pct": -25.78,
+        "oi_var_30d_pct": -45.33,
         "fuente": "Hyperliquid (un solo mercado, no agregado)"
       }
     }
