@@ -1,18 +1,18 @@
-# Señales 2026-12-20
+# Señales 2026-12-21
 
-- Snapshot: `3ebf4fd19dc3`
+- Snapshot: `19170489d502`
 - Estado: **OK**
-- Generado: 2026-12-20T09:04:26Z
-- Válido hasta: 2026-12-21T21:04:26Z
+- Generado: 2026-12-21T09:19:32Z
+- Válido hasta: 2026-12-22T21:19:32Z
 - Aviso: Precio realizado tomado de Coin Metrics CapMVRVCur. Antes fallaron: Coin Metrics CapRealUSD: HTTPError: 403 Client Error: Forbidden for url: https://community-api.coinmetrics.io/v4/timeseries/as
 
 ## Cambios desde el archivo anterior
 
-Ninguna condición ha cambiado desde el snapshot `64724a6b1ba8` (2026-12-19T09:15:52Z).
+- btc.suelo.fecha_minimo: 2026-12-06 → 2026-12-20
 
 ## Cambios en los últimos 7 días
 
-- sol.suelo.fecha_minimo: 2026-12-06 → 2026-12-13
+- btc.suelo.fecha_minimo: 2026-12-06 → 2026-12-20
 
 ## BTC
 
@@ -20,50 +20,50 @@ Ninguna condición ha cambiado desde el snapshot `64724a6b1ba8` (2026-12-19T09:1
 
 | Dato | Valor |
 |---|---|
-| precio_referencia_usd | 47070.07 |
-| precio_referencia_fecha | 2026-12-19 |
+| precio_referencia_usd | 46324.26 |
+| precio_referencia_fecha | 2026-12-20 |
 | dato_diario_al_dia | True |
-| cierre_semanal_usd | 47662.06 |
-| cierre_semanal_fecha | 2026-12-13 |
+| cierre_semanal_usd | 46324.26 |
+| cierre_semanal_fecha | 2026-12-20 |
 | cierre_semanal_al_dia | True |
-| evento_4s_umbral_usd | 42895.85 |
+| evento_4s_umbral_usd | 41691.83 |
 | pausa_sistema_activa | True |
-| semanas_desde_maximo | 62 |
-| caida_desde_maximo_pct | -61.41 |
-| rebote_desde_minimo_pct | 2.86 |
+| semanas_desde_maximo | 63 |
+| caida_desde_maximo_pct | -62.5 |
+| rebote_desde_minimo_pct | 0.0 |
 | confirmacion_semanas_seguidas_activa | 0 |
 
 ### Tendencia
 
 | Dato | Valor |
 |---|---|
-| fecha_ultimo_dato | 2026-12-19 |
-| fecha_ultimo_cierre_semanal | 2026-12-13 |
-| precio_referencia_usd | 47070.07 |
-| cierre_semanal_usd | 47662.06 |
-| var_semanal_pct | 2.86 |
-| var_7d_pct | -1.05 |
-| var_30d_pct | -23.93 |
-| sma50d | 60211.45 |
-| sma200d | 68890.96 |
+| fecha_ultimo_dato | 2026-12-20 |
+| fecha_ultimo_cierre_semanal | 2026-12-20 |
+| precio_referencia_usd | 46324.26 |
+| cierre_semanal_usd | 46324.26 |
+| var_semanal_pct | -2.81 |
+| var_7d_pct | -2.81 |
+| var_30d_pct | -21.29 |
+| sma50d | 59589.92 |
+| sma200d | 68801.42 |
 | sma50d_sobre_sma200d | False |
-| sma20w | 71713.8 |
-| ema21w | 68386.39 |
-| sma200w | 68584.86 |
+| sma20w | 70857.73 |
+| ema21w | 66380.74 |
+| sma200w | 68694.64 |
 | cierre_sobre_sma20w | False |
-| rsi14_diario | 38.03 |
-| rsi14_semanal | 28.15 |
-| macd_semanal | -5013.81 |
-| macd_semanal_senal | -1542.19 |
+| rsi14_diario | 36.57 |
+| rsi14_semanal | 27.42 |
+| macd_semanal | -6101.51 |
+| macd_semanal_senal | -2454.06 |
 | ultimo_cierre_mensual_fecha | 2026-11-30 |
 | ultimo_cierre_mensual_usd | 59584.42 |
 | var_mensual_pct | -23.02 |
 | ultimo_cierre_anual_fecha | 2025-12-31 |
 | ultimo_cierre_anual_usd | 87516.98 |
 | var_anual_pct | -6.29 |
-| precio_kraken_contraste_usd | 46524.5 |
+| precio_kraken_contraste_usd | 45357.3 |
 
-ultimos_30_cierres_semanales: 2026-05-24 = 76950.99, 2026-05-31 = 73599.56, 2026-06-07 = 63158.25, 2026-06-14 = 65615.33, 2026-06-21 = 63365.44, 2026-06-28 = 59516.67, 2026-07-05 = 63619.88, 2026-07-12 = 63752.27, 2026-07-19 = 64653.05, 2026-07-26 = 65328.79, 2026-08-02 = 63445.68, 2026-08-09 = 64864.93, 2026-08-16 = 62818.41, 2026-08-23 = 77593.03, 2026-08-30 = 77689.19, 2026-09-06 = 80319.97, 2026-09-13 = 76759.26, 2026-09-20 = 81194.74, 2026-09-27 = 84392.47, 2026-10-04 = 86520.8, 2026-10-11 = 83636.61, 2026-10-18 = 81935.17, 2026-10-25 = 80038.91, 2026-11-01 = 78135.08, 2026-11-08 = 74967.26, 2026-11-15 = 65189.11, 2026-11-22 = 61103.71, 2026-11-29 = 59675.08, 2026-12-06 = 46334.58, 2026-12-13 = 47662.06
+ultimos_30_cierres_semanales: 2026-05-31 = 73599.56, 2026-06-07 = 63158.25, 2026-06-14 = 65615.33, 2026-06-21 = 63365.44, 2026-06-28 = 59516.67, 2026-07-05 = 63619.88, 2026-07-12 = 63752.27, 2026-07-19 = 64653.05, 2026-07-26 = 65328.79, 2026-08-02 = 63445.68, 2026-08-09 = 64864.93, 2026-08-16 = 62818.41, 2026-08-23 = 77593.03, 2026-08-30 = 77689.19, 2026-09-06 = 80319.97, 2026-09-13 = 76759.26, 2026-09-20 = 81194.74, 2026-09-27 = 84392.47, 2026-10-04 = 86520.8, 2026-10-11 = 83636.61, 2026-10-18 = 81935.17, 2026-10-25 = 80038.91, 2026-11-01 = 78135.08, 2026-11-08 = 74967.26, 2026-11-15 = 65189.11, 2026-11-22 = 61103.71, 2026-11-29 = 59675.08, 2026-12-06 = 46334.58, 2026-12-13 = 47662.06, 2026-12-20 = 46324.26
 
 ultimos_24_cierres_mensuales: 2024-12-31 = 93389.73, 2025-01-31 = 102263.04, 2025-02-28 = 84243.78, 2025-03-31 = 82461.45, 2025-04-30 = 94236.73, 2025-05-31 = 104708.96, 2025-06-30 = 107153.1, 2025-07-31 = 115848.34, 2025-08-31 = 108316.45, 2025-09-30 = 113971.74, 2025-10-31 = 109554.24, 2025-11-30 = 90607.7, 2025-12-31 = 87516.98, 2026-01-31 = 78702.39, 2026-02-28 = 66965.64, 2026-03-31 = 68214.87, 2026-04-30 = 76299.62, 2026-05-31 = 73599.56, 2026-06-30 = 58525.08, 2026-07-31 = 62875.18, 2026-08-31 = 78533.89, 2026-09-30 = 83579.67, 2026-10-31 = 77401.02, 2026-11-30 = 59584.42
 
@@ -75,23 +75,23 @@ ultimos_10_cierres_anuales: 2016-12-31 = 968.97, 2017-12-31 = 13921.48, 2018-12-
 |---|---|
 | maximo_cierre_semanal_usd | 123523.77 |
 | fecha_maximo | 2025-10-05 |
-| semanas_desde_maximo | 62 |
-| minimo_tras_maximo_usd | 46334.58 |
-| fecha_minimo | 2026-12-06 |
-| caida_desde_maximo_pct | -61.41 |
-| rebote_desde_minimo_pct | 2.86 |
+| semanas_desde_maximo | 63 |
+| minimo_tras_maximo_usd | 46324.26 |
+| fecha_minimo | 2026-12-20 |
+| caida_desde_maximo_pct | -62.5 |
+| rebote_desde_minimo_pct | 0.0 |
 
 ### Suelo
 
 | Dato | Valor |
 |---|---|
-| minimo_usd | 46334.58 |
-| fecha_minimo | 2026-12-06 |
-| semanas_antiguedad | 1 |
-| rebote_maximo_desde_minimo_pct | 2.86 |
+| minimo_usd | 46324.26 |
+| fecha_minimo | 2026-12-20 |
+| semanas_antiguedad | 0 |
+| rebote_maximo_desde_minimo_pct | 0.0 |
 | validado | False |
-| nivel_invalidacion_usd | 46334.58 |
-| ultimo_cierre_sobre_suelo_pct | 2.86 |
+| nivel_invalidacion_usd | 46324.26 |
+| ultimo_cierre_sobre_suelo_pct | 0.0 |
 | retest | False |
 | invalidado_en_ultimo_cierre | False |
 | ultima_invalidacion_fecha | 2026-12-06 |
@@ -101,48 +101,48 @@ ultimos_10_cierres_anuales: 2016-12-31 = 968.97, 2017-12-31 = 13921.48, 2018-12-
 
 | Dato | Valor |
 |---|---|
-| realized_price_usd | 49766.82 |
-| realized_price_fecha | 2026-12-19 |
+| realized_price_usd | 49802.98 |
+| realized_price_fecha | 2026-12-20 |
 | precio_bajo_realized | True |
-| mvrv | 0.945812 |
-| mvrv_z | -0.0873222 |
-| nupl | -0.0572921 |
-| puell | 0.602624 |
+| mvrv | 0.93015 |
+| mvrv_z | -0.112649 |
+| nupl | -0.0750949 |
+| puell | 0.607523 |
 | hash_ribbons_30_bajo_60 | True |
-| hash_ribbons_dias_en_estado | 25 |
-| lth_sopr | 0.6031 |
-| lth_sopr_fecha | 2026-12-13 |
+| hash_ribbons_dias_en_estado | 26 |
+| lth_sopr | 0.6728 |
+| lth_sopr_fecha | 2026-12-14 |
 | realized_fuente | Coin Metrics CapMVRVCur |
 
 ### Derivados
 
 | Dato | Valor |
 |---|---|
-| funding_medio_7d_pct_hora | 0.00079 |
-| funding_medio_7d_anualizado_pct | 6.9 |
-| funding_medio_14d_pct_hora | 0.000806 |
-| horas_funding_negativo_7d | 25 |
-| open_interest_usd | 2177734792.0 |
-| volumen_24h_usd | 1314797532.0 |
-| oi_var_7d_pct | -0.77 |
-| oi_var_30d_pct | -12.55 |
+| funding_medio_7d_pct_hora | 0.00083 |
+| funding_medio_7d_anualizado_pct | 7.3 |
+| funding_medio_14d_pct_hora | 0.000749 |
+| horas_funding_negativo_7d | 24 |
+| open_interest_usd | 2068024928.0 |
+| volumen_24h_usd | 3072982231.0 |
+| oi_var_7d_pct | 2.34 |
+| oi_var_30d_pct | 1.9 |
 | fuente | Hyperliquid (un solo mercado, no agregado) |
 
 ### Fundamentales
 
 | Dato | Valor |
 |---|---|
-| comisiones_media_7d_usd | 135389.0 |
-| comisiones_var_vs_30d_previos_pct | -34.11 |
+| comisiones_media_7d_usd | 132986.0 |
+| comisiones_var_vs_30d_previos_pct | -34.39 |
 | comisiones_fuente | DefiLlama red bitcoin |
-| mcap_usd | 937535928660.0 |
-| fdv_usd | 937535928660.0 |
+| mcap_usd | 913784323282.0 |
+| fdv_usd | 913784323282.0 |
 | oferta_circulante | 20124391.0 |
 | fdv_sobre_mcap | 1.0 |
-| mcap_var_30d_pct | -24.58 |
+| mcap_var_30d_pct | -18.53 |
 | valoracion_base | comisiones de red (sin emisión) |
-| mcap_sobre_base_anualizada | 18971.9 |
-| mcap_sobre_base_percentil_365d | 42.7 |
+| mcap_sobre_base_anualizada | 18825.5 |
+| mcap_sobre_base_percentil_365d | 41.0 |
 | mcap_sobre_base_min_365d | 8688.7 |
 | mcap_sobre_base_max_365d | 25376.0 |
 | mercado_fuente | CoinGecko |
@@ -179,7 +179,7 @@ ultimos_10_cierres_anuales: 2016-12-31 = 968.97, 2017-12-31 = 13921.48, 2018-12-
 ### Frecuencia histórica de los eventos (desde 2010-07-18)
 
 - evento_4s: ocurrió el 69.0 % de 855 semanas resueltas
-- evento_8s: ocurrió el 56.0 % de 847 semanas resueltas
+- evento_8s: ocurrió el 55.8 % de 849 semanas resueltas
 
 ### Resolución del evento de ciclo
 
@@ -189,14 +189,14 @@ ultimos_10_cierres_anuales: 2016-12-31 = 968.97, 2017-12-31 = 13921.48, 2018-12-
 | 2026-11-15 | 59516.67 | False | pendiente | pendiente |
 | 2026-11-22 | 59516.67 | False | pendiente | pendiente |
 | 2026-11-29 | 59516.67 | False | pendiente | pendiente |
-| 2026-12-06 | 46334.58 | pendiente | pendiente | pendiente |
-| 2026-12-13 | 46334.58 | pendiente | pendiente | pendiente |
+| 2026-12-06 | 46334.58 | False | pendiente | pendiente |
+| 2026-12-13 | 46334.58 | False | pendiente | pendiente |
+| 2026-12-20 | 46324.26 | pendiente | pendiente | pendiente |
 
 ### Resolución de eventos (últimas 30 semanas)
 
 | Cierre | USD | Evento 4 s | Evento 8 s |
 |---|---|---|---|
-| 2026-05-24 | 76950.99 | False | True |
 | 2026-05-31 | 73599.56 | False | True |
 | 2026-06-07 | 63158.25 | True | False |
 | 2026-06-14 | 65615.33 | True | False |
@@ -216,8 +216,8 @@ ultimos_10_cierres_anuales: 2016-12-31 = 968.97, 2017-12-31 = 13921.48, 2018-12-
 | 2026-09-20 | 81194.74 | True | False |
 | 2026-09-27 | 84392.47 | True | False |
 | 2026-10-04 | 86520.8 | True | False |
-| 2026-10-11 | 83636.61 | False | pendiente |
-| 2026-10-18 | 81935.17 | False | pendiente |
+| 2026-10-11 | 83636.61 | False | False |
+| 2026-10-18 | 81935.17 | False | False |
 | 2026-10-25 | 80038.91 | False | pendiente |
 | 2026-11-01 | 78135.08 | False | pendiente |
 | 2026-11-08 | 74967.26 | False | pendiente |
@@ -226,6 +226,7 @@ ultimos_10_cierres_anuales: 2016-12-31 = 968.97, 2017-12-31 = 13921.48, 2018-12-
 | 2026-11-29 | 59675.08 | False | pendiente |
 | 2026-12-06 | 46334.58 | pendiente | pendiente |
 | 2026-12-13 | 47662.06 | pendiente | pendiente |
+| 2026-12-20 | 46324.26 | pendiente | pendiente |
 
 ## SOL
 
@@ -233,49 +234,49 @@ ultimos_10_cierres_anuales: 2016-12-31 = 968.97, 2017-12-31 = 13921.48, 2018-12-
 
 | Dato | Valor |
 |---|---|
-| precio_referencia_usd | 60.29 |
-| precio_referencia_fecha | 2026-12-19 |
+| precio_referencia_usd | 59.32 |
+| precio_referencia_fecha | 2026-12-20 |
 | dato_diario_al_dia | True |
-| cierre_semanal_usd | 57.46 |
-| cierre_semanal_fecha | 2026-12-13 |
+| cierre_semanal_usd | 59.32 |
+| cierre_semanal_fecha | 2026-12-20 |
 | cierre_semanal_al_dia | True |
-| evento_4s_umbral_usd | 51.71 |
+| evento_4s_umbral_usd | 53.39 |
 | pausa_sistema_activa | True |
-| semanas_desde_maximo | 107 |
-| caida_desde_maximo_pct | -77.33 |
-| rebote_desde_minimo_pct | 0.0 |
+| semanas_desde_maximo | 108 |
+| caida_desde_maximo_pct | -76.6 |
+| rebote_desde_minimo_pct | 3.23 |
 
 ### Tendencia
 
 | Dato | Valor |
 |---|---|
-| fecha_ultimo_dato | 2026-12-19 |
-| fecha_ultimo_cierre_semanal | 2026-12-13 |
-| precio_referencia_usd | 60.29 |
-| cierre_semanal_usd | 57.46 |
-| var_semanal_pct | -5.86 |
-| var_7d_pct | 5.69 |
-| var_30d_pct | -17.47 |
-| sma50d | 71.75 |
-| sma200d | 85.13 |
+| fecha_ultimo_dato | 2026-12-20 |
+| fecha_ultimo_cierre_semanal | 2026-12-20 |
+| precio_referencia_usd | 59.32 |
+| cierre_semanal_usd | 59.32 |
+| var_semanal_pct | 3.23 |
+| var_7d_pct | 3.23 |
+| var_30d_pct | -14.0 |
+| sma50d | 71.03 |
+| sma200d | 85.07 |
 | sma50d_sobre_sma200d | False |
-| sma20w | 90.6 |
-| ema21w | 85.07 |
-| sma200w | 114.69 |
+| sma20w | 89.89 |
+| ema21w | 82.73 |
+| sma200w | 114.86 |
 | cierre_sobre_sma20w | False |
-| rsi14_diario | 43.86 |
-| rsi14_semanal | 31.68 |
-| macd_semanal | -7.32 |
-| macd_semanal_senal | -2.64 |
+| rsi14_diario | 42.16 |
+| rsi14_semanal | 33.19 |
+| macd_semanal | -8.41 |
+| macd_semanal_senal | -3.8 |
 | ultimo_cierre_mensual_fecha | 2026-11-30 |
 | ultimo_cierre_mensual_usd | 72.46 |
 | var_mensual_pct | -23.96 |
 | ultimo_cierre_anual_fecha | 2025-12-31 |
 | ultimo_cierre_anual_usd | 124.58 |
 | var_anual_pct | -34.21 |
-| precio_kraken_contraste_usd | 59.72 |
+| precio_kraken_contraste_usd | 58.01 |
 
-ultimos_30_cierres_semanales: 2026-05-24 = 85.19, 2026-05-31 = 82.21, 2026-06-07 = 66.2, 2026-06-14 = 70.85, 2026-06-21 = 72.54, 2026-06-28 = 71.19, 2026-07-05 = 81.56, 2026-07-12 = 76.76, 2026-07-19 = 76.29, 2026-07-26 = 76.63, 2026-08-02 = 73.48, 2026-08-09 = 76.34, 2026-08-16 = 74.5, 2026-08-23 = 95.37, 2026-08-30 = 101.89, 2026-09-06 = 106.49, 2026-09-13 = 99.48, 2026-09-20 = 111.0, 2026-09-27 = 121.91, 2026-10-04 = 121.63, 2026-10-11 = 111.15, 2026-10-18 = 103.94, 2026-10-25 = 101.14, 2026-11-01 = 94.26, 2026-11-08 = 86.91, 2026-11-15 = 72.51, 2026-11-22 = 70.51, 2026-11-29 = 70.91, 2026-12-06 = 61.04, 2026-12-13 = 57.46
+ultimos_30_cierres_semanales: 2026-05-31 = 82.21, 2026-06-07 = 66.2, 2026-06-14 = 70.85, 2026-06-21 = 72.54, 2026-06-28 = 71.19, 2026-07-05 = 81.56, 2026-07-12 = 76.76, 2026-07-19 = 76.29, 2026-07-26 = 76.63, 2026-08-02 = 73.48, 2026-08-09 = 76.34, 2026-08-16 = 74.5, 2026-08-23 = 95.37, 2026-08-30 = 101.89, 2026-09-06 = 106.49, 2026-09-13 = 99.48, 2026-09-20 = 111.0, 2026-09-27 = 121.91, 2026-10-04 = 121.63, 2026-10-11 = 111.15, 2026-10-18 = 103.94, 2026-10-25 = 101.14, 2026-11-01 = 94.26, 2026-11-08 = 86.91, 2026-11-15 = 72.51, 2026-11-22 = 70.51, 2026-11-29 = 70.91, 2026-12-06 = 61.04, 2026-12-13 = 57.46, 2026-12-20 = 59.32
 
 ultimos_24_cierres_mensuales: 2024-12-31 = 189.36, 2025-01-31 = 231.1, 2025-02-28 = 147.72, 2025-03-31 = 124.99, 2025-04-30 = 147.76, 2025-05-31 = 156.77, 2025-06-30 = 155.13, 2025-07-31 = 172.34, 2025-08-31 = 201.43, 2025-09-30 = 208.58, 2025-10-31 = 187.36, 2025-11-30 = 135.07, 2025-12-31 = 124.58, 2026-01-31 = 105.31, 2026-02-28 = 84.3, 2026-03-31 = 83.0, 2026-04-30 = 82.99, 2026-05-31 = 82.21, 2026-06-30 = 73.47, 2026-07-31 = 72.81, 2026-08-31 = 103.03, 2026-09-30 = 118.08, 2026-10-31 = 95.29, 2026-11-30 = 72.46
 
@@ -287,11 +288,11 @@ ultimos_10_cierres_anuales: 2020-12-31 = 1.51, 2021-12-31 = 170.53, 2022-12-31 =
 |---|---|
 | maximo_cierre_semanal_usd | 253.53 |
 | fecha_maximo | 2024-11-24 |
-| semanas_desde_maximo | 107 |
+| semanas_desde_maximo | 108 |
 | minimo_tras_maximo_usd | 57.46 |
 | fecha_minimo | 2026-12-13 |
-| caida_desde_maximo_pct | -77.33 |
-| rebote_desde_minimo_pct | 0.0 |
+| caida_desde_maximo_pct | -76.6 |
+| rebote_desde_minimo_pct | 3.23 |
 
 ### Suelo
 
@@ -299,11 +300,11 @@ ultimos_10_cierres_anuales: 2020-12-31 = 1.51, 2021-12-31 = 170.53, 2022-12-31 =
 |---|---|
 | minimo_usd | 57.46 |
 | fecha_minimo | 2026-12-13 |
-| semanas_antiguedad | 0 |
-| rebote_maximo_desde_minimo_pct | 0.0 |
+| semanas_antiguedad | 1 |
+| rebote_maximo_desde_minimo_pct | 3.23 |
 | validado | False |
 | nivel_invalidacion_usd | 57.46 |
-| ultimo_cierre_sobre_suelo_pct | 0.0 |
+| ultimo_cierre_sobre_suelo_pct | 3.23 |
 | retest | False |
 | invalidado_en_ultimo_cierre | False |
 | ultima_invalidacion_fecha | 2026-12-06 |
@@ -313,21 +314,21 @@ ultimos_10_cierres_anuales: 2020-12-31 = 1.51, 2021-12-31 = 170.53, 2022-12-31 =
 
 | Dato | Valor |
 |---|---|
-| funding_medio_7d_pct_hora | 0.000744 |
-| funding_medio_7d_anualizado_pct | 6.5 |
-| funding_medio_14d_pct_hora | 0.000504 |
-| horas_funding_negativo_7d | 21 |
-| open_interest_usd | 277990749.0 |
-| volumen_24h_usd | 82975321.0 |
-| oi_var_7d_pct | 3.56 |
-| oi_var_30d_pct | -7.92 |
+| funding_medio_7d_pct_hora | 0.00073 |
+| funding_medio_7d_anualizado_pct | 6.4 |
+| funding_medio_14d_pct_hora | 0.000533 |
+| horas_funding_negativo_7d | 23 |
+| open_interest_usd | 264461731.0 |
+| volumen_24h_usd | 134218567.0 |
+| oi_var_7d_pct | -2.24 |
+| oi_var_30d_pct | -2.05 |
 | fuente | Hyperliquid (un solo mercado, no agregado) |
 
 ### Ratio_sol_btc
 
 | Dato | Valor |
 |---|---|
-| ratio_sol_btc | 0.00128077354 |
+| ratio_sol_btc | 0.00128049412 |
 | percentil_52s | 70.1 |
 | minimo_52s | 0.00102131207 |
 | maximo_52s | 0.00153378805 |
@@ -336,28 +337,28 @@ ultimos_10_cierres_anuales: 2020-12-31 = 1.51, 2021-12-31 = 170.53, 2022-12-31 =
 
 | Dato | Valor |
 |---|---|
-| tvl_usd | 4028570539.0 |
-| tvl_fecha | 2026-12-19 |
-| tvl_usd_var_90d_pct | -34.8 |
-| tvl_en_sol_var_90d_pct | 20.05 |
-| fees_media_7d_usd | 290305.0 |
-| fees_var_vs_30d_previos_pct | -22.31 |
+| tvl_usd | 4064587015.0 |
+| tvl_fecha | 2026-12-20 |
+| tvl_usd_var_90d_pct | -34.53 |
+| tvl_en_sol_var_90d_pct | 31.14 |
+| fees_media_7d_usd | 292000.0 |
+| fees_var_vs_30d_previos_pct | -20.48 |
 | fees_fuente | DefiLlama red solana |
-| ingresos_red_media_7d_usd | 22888.0 |
-| ingresos_red_var_vs_30d_previos_pct | -17.82 |
+| ingresos_red_media_7d_usd | 22936.0 |
+| ingresos_red_var_vs_30d_previos_pct | -16.31 |
 | ingresos_red_fuente | DefiLlama red solana |
-| fees_apps_ecosistema_media_7d_usd | 5714156.0 |
-| fees_apps_ecosistema_var_vs_30d_previos_pct | -22.57 |
-| stablecoins_solana_usd | 12872589078.0 |
-| stablecoins_solana_var_30d_pct | -3.71 |
-| mcap_usd | 35628205605.0 |
-| fdv_usd | 38241031257.0 |
-| oferta_circulante | 595858192.0 |
+| fees_apps_ecosistema_media_7d_usd | 5742257.0 |
+| fees_apps_ecosistema_var_vs_30d_previos_pct | -20.79 |
+| stablecoins_solana_usd | 12749237566.0 |
+| stablecoins_solana_var_30d_pct | -3.24 |
+| mcap_usd | 34556687292.0 |
+| fdv_usd | 37091020039.0 |
+| oferta_circulante | 595913144.0 |
 | fdv_sobre_mcap | 1.07 |
-| mcap_var_30d_pct | -17.0 |
+| mcap_var_30d_pct | -10.72 |
 | valoracion_base | comisiones de red |
-| mcap_sobre_base_anualizada | 336.2 |
-| mcap_sobre_base_percentil_365d | 96.1 |
+| mcap_sobre_base_anualizada | 324.2 |
+| mcap_sobre_base_percentil_365d | 93.4 |
 | mcap_sobre_base_min_365d | 138.3 |
 | mcap_sobre_base_max_365d | 377.8 |
 | mercado_fuente | CoinGecko |
@@ -404,12 +405,12 @@ ultimos_10_cierres_anuales: 2020-12-31 = 1.51, 2021-12-31 = 170.53, 2022-12-31 =
 | 2026-11-29 | 66.2 | False | pendiente | pendiente |
 | 2026-12-06 | 61.04 | False | pendiente | pendiente |
 | 2026-12-13 | 57.46 | pendiente | pendiente | pendiente |
+| 2026-12-20 | 57.46 | pendiente | pendiente | pendiente |
 
 ### Resolución de eventos (últimas 30 semanas)
 
 | Cierre | USD | Evento 4 s | Evento 8 s |
 |---|---|---|---|
-| 2026-05-24 | 85.19 | False | True |
 | 2026-05-31 | 82.21 | False | True |
 | 2026-06-07 | 66.2 | True | False |
 | 2026-06-14 | 70.85 | True | False |
@@ -439,6 +440,7 @@ ultimos_10_cierres_anuales: 2020-12-31 = 1.51, 2021-12-31 = 170.53, 2022-12-31 =
 | 2026-11-29 | 70.91 | False | pendiente |
 | 2026-12-06 | 61.04 | pendiente | pendiente |
 | 2026-12-13 | 57.46 | pendiente | pendiente |
+| 2026-12-20 | 59.32 | pendiente | pendiente |
 
 ### Pausa del sistema (calculada sobre BTC, aplica a BTC y SOL)
 
@@ -461,49 +463,49 @@ Fuente de precio: Hyperliquid, perpetuo (no es precio spot). Datos desde 2023-05
 
 | Dato | Valor |
 |---|---|
-| precio_referencia_usd | 0.6104 |
-| precio_referencia_fecha | 2026-12-19 |
+| precio_referencia_usd | 0.58509 |
+| precio_referencia_fecha | 2026-12-20 |
 | dato_diario_al_dia | True |
-| cierre_semanal_usd | 0.5775 |
-| cierre_semanal_fecha | 2026-12-13 |
-| semanas_desde_maximo | 101 |
-| caida_desde_maximo_pct | -89.0 |
-| rebote_desde_minimo_pct | 0.0 |
+| cierre_semanal_usd | 0.58509 |
+| cierre_semanal_fecha | 2026-12-20 |
+| semanas_desde_maximo | 102 |
+| caida_desde_maximo_pct | -88.86 |
+| rebote_desde_minimo_pct | 1.31 |
 
-Techo ratio/BTC: percentil 63.2 (umbral 80) → no supera
+Techo ratio/BTC: percentil 56.6 (umbral 80) → no supera
 
 ### SUI tendencia
 
 | Dato | Valor |
 |---|---|
-| fecha_ultimo_dato | 2026-12-19 |
-| fecha_ultimo_cierre_semanal | 2026-12-13 |
-| precio_referencia_usd | 0.6104 |
-| cierre_semanal_usd | 0.5775 |
-| var_semanal_pct | -1.62 |
-| var_7d_pct | 5.57 |
-| var_30d_pct | -14.02 |
-| sma50d | 0.69392 |
-| sma200d | 0.78893 |
+| fecha_ultimo_dato | 2026-12-20 |
+| fecha_ultimo_cierre_semanal | 2026-12-20 |
+| precio_referencia_usd | 0.58509 |
+| cierre_semanal_usd | 0.58509 |
+| var_semanal_pct | 1.31 |
+| var_7d_pct | 1.31 |
+| var_30d_pct | -10.15 |
+| sma50d | 0.68764 |
+| sma200d | 0.78773 |
 | sma50d_sobre_sma200d | False |
-| sma20w | 0.8239 |
-| ema21w | 0.81473 |
+| sma20w | 0.81869 |
+| ema21w | 0.79386 |
 | sma200w | SIN DATO |
 | cierre_sobre_sma20w | False |
-| rsi14_diario | 48.53 |
-| rsi14_semanal | 37.49 |
-| macd_semanal | -0.094101 |
-| macd_semanal_senal | -0.069934 |
+| rsi14_diario | 43.86 |
+| rsi14_semanal | 37.9 |
+| macd_semanal | -0.10082 |
+| macd_semanal_senal | -0.076112 |
 | ultimo_cierre_mensual_fecha | 2026-11-30 |
 | ultimo_cierre_mensual_usd | 0.66997 |
 | var_mensual_pct | -25.47 |
 | ultimo_cierre_anual_fecha | 2025-12-31 |
 | ultimo_cierre_anual_usd | 1.4 |
 | var_anual_pct | -65.92 |
-| precio_spot_contraste_usd | 0.5945 |
+| precio_spot_contraste_usd | 0.5763 |
 | precio_spot_contraste_fuente | Kraken |
 
-ultimos_30_cierres_semanales: 2026-05-24 = 1.03, 2026-05-31 = 0.895, 2026-06-07 = 0.75876, 2026-06-14 = 0.80314, 2026-06-21 = 0.69321, 2026-06-28 = 0.68111, 2026-07-05 = 0.75645, 2026-07-12 = 0.73624, 2026-07-19 = 0.74977, 2026-07-26 = 0.72288, 2026-08-02 = 0.68937, 2026-08-09 = 0.68616, 2026-08-16 = 0.67086, 2026-08-23 = 0.85106, 2026-08-30 = 0.7116, 2026-09-06 = 0.81249, 2026-09-13 = 0.70156, 2026-09-20 = 0.89853, 2026-09-27 = 1.26, 2026-10-04 = 1.21, 2026-10-11 = 1.13, 2026-10-18 = 0.99663, 2026-10-25 = 0.91984, 2026-11-01 = 0.90083, 2026-11-08 = 0.82041, 2026-11-15 = 0.73737, 2026-11-22 = 0.65585, 2026-11-29 = 0.65648, 2026-12-06 = 0.58698, 2026-12-13 = 0.5775
+ultimos_30_cierres_semanales: 2026-05-31 = 0.895, 2026-06-07 = 0.75876, 2026-06-14 = 0.80314, 2026-06-21 = 0.69321, 2026-06-28 = 0.68111, 2026-07-05 = 0.75645, 2026-07-12 = 0.73624, 2026-07-19 = 0.74977, 2026-07-26 = 0.72288, 2026-08-02 = 0.68937, 2026-08-09 = 0.68616, 2026-08-16 = 0.67086, 2026-08-23 = 0.85106, 2026-08-30 = 0.7116, 2026-09-06 = 0.81249, 2026-09-13 = 0.70156, 2026-09-20 = 0.89853, 2026-09-27 = 1.26, 2026-10-04 = 1.21, 2026-10-11 = 1.13, 2026-10-18 = 0.99663, 2026-10-25 = 0.91984, 2026-11-01 = 0.90083, 2026-11-08 = 0.82041, 2026-11-15 = 0.73737, 2026-11-22 = 0.65585, 2026-11-29 = 0.65648, 2026-12-06 = 0.58698, 2026-12-13 = 0.5775, 2026-12-20 = 0.58509
 
 ultimos_24_cierres_mensuales: 2024-12-31 = 4.12, 2025-01-31 = 4.09, 2025-02-28 = 2.83, 2025-03-31 = 2.27, 2025-04-30 = 3.51, 2025-05-31 = 3.25, 2025-06-30 = 2.77, 2025-07-31 = 3.61, 2025-08-31 = 3.25, 2025-09-30 = 3.26, 2025-10-31 = 2.36, 2025-11-30 = 1.5, 2025-12-31 = 1.4, 2026-01-31 = 1.15, 2026-02-28 = 0.90317, 2026-03-31 = 0.87858, 2026-04-30 = 0.90773, 2026-05-31 = 0.895, 2026-06-30 = 0.69078, 2026-07-31 = 0.68156, 2026-08-31 = 0.72697, 2026-09-30 = 1.17, 2026-10-31 = 0.89897, 2026-11-30 = 0.66997
 
@@ -515,19 +517,19 @@ ultimos_10_cierres_anuales: 2023-12-31 = 0.77657, 2024-12-31 = 4.12, 2025-12-31 
 |---|---|
 | maximo_cierre_semanal_usd | 5.25 |
 | fecha_maximo | 2025-01-05 |
-| semanas_desde_maximo | 101 |
+| semanas_desde_maximo | 102 |
 | minimo_tras_maximo_usd | 0.5775 |
 | fecha_minimo | 2026-12-13 |
-| caida_desde_maximo_pct | -89.0 |
-| rebote_desde_minimo_pct | 0.0 |
+| caida_desde_maximo_pct | -88.86 |
+| rebote_desde_minimo_pct | 1.31 |
 
 ### SUI ratio_btc
 
 | Dato | Valor |
 |---|---|
-| ratio_btc | 1.296789963689e-05 |
-| percentil_52s | 63.2 |
-| percentil_desde_listado | 20.5 |
+| ratio_btc | 1.263031468309e-05 |
+| percentil_52s | 56.6 |
+| percentil_desde_listado | 17.3 |
 | minimo_52s | 9.07291618781e-06 |
 | maximo_52s | 2.034640133263e-05 |
 
@@ -535,27 +537,27 @@ ultimos_10_cierres_anuales: 2023-12-31 = 0.77657, 2024-12-31 = 4.12, 2025-12-31 
 
 | Dato | Valor |
 |---|---|
-| tvl_usd | 349883257.0 |
-| tvl_fecha | 2026-12-19 |
-| tvl_usd_var_90d_pct | -28.44 |
-| tvl_nativo_var_90d_pct | 5.34 |
+| tvl_usd | 360009231.0 |
+| tvl_fecha | 2026-12-20 |
+| tvl_usd_var_90d_pct | -30.72 |
+| tvl_nativo_var_90d_pct | 23.6 |
 | tvl_fuente | DefiLlama Sui |
-| fees_media_7d_usd | 2242.0 |
-| fees_var_vs_30d_previos_pct | -56.86 |
+| fees_media_7d_usd | 2283.0 |
+| fees_var_vs_30d_previos_pct | -55.67 |
 | fees_fuente | DefiLlama red sui |
 | ingresos_media_7d_usd | 19.0 |
-| ingresos_var_vs_30d_previos_pct | -38.11 |
+| ingresos_var_vs_30d_previos_pct | -36.21 |
 | ingresos_fuente | DefiLlama red sui |
-| fees_apps_ecosistema_media_7d_usd | 94702.0 |
-| fees_apps_ecosistema_var_vs_30d_previos_pct | -5.64 |
-| mcap_usd | 2475708802.0 |
-| fdv_usd | 5951737280.0 |
+| fees_apps_ecosistema_media_7d_usd | 94760.0 |
+| fees_apps_ecosistema_var_vs_30d_previos_pct | -3.09 |
+| mcap_usd | 2398842263.0 |
+| fdv_usd | 5766945979.0 |
 | oferta_circulante | 4159640599.0 |
 | fdv_sobre_mcap | 2.4 |
-| mcap_var_30d_pct | -14.29 |
+| mcap_var_30d_pct | -2.79 |
 | valoracion_base | comisiones de red |
-| mcap_sobre_base_anualizada | 3025.9 |
-| mcap_sobre_base_percentil_365d | 77.7 |
+| mcap_sobre_base_anualizada | 2879.1 |
+| mcap_sobre_base_percentil_365d | 75.8 |
 | mcap_sobre_base_min_365d | 615.7 |
 | mcap_sobre_base_max_365d | 4381.6 |
 | mercado_fuente | CoinGecko |
@@ -564,14 +566,14 @@ ultimos_10_cierres_anuales: 2023-12-31 = 0.77657, 2024-12-31 = 4.12, 2025-12-31 
 
 | Dato | Valor |
 |---|---|
-| funding_medio_7d_pct_hora | -0.000227 |
-| funding_medio_7d_anualizado_pct | -2.0 |
-| funding_medio_14d_pct_hora | 9.9e-05 |
-| horas_funding_negativo_7d | 71 |
-| open_interest_usd | 12687401.0 |
-| volumen_24h_usd | 3228221.0 |
-| oi_var_7d_pct | -1.34 |
-| oi_var_30d_pct | -12.74 |
+| funding_medio_7d_pct_hora | -0.000165 |
+| funding_medio_7d_anualizado_pct | -1.4 |
+| funding_medio_14d_pct_hora | 0.000159 |
+| horas_funding_negativo_7d | 67 |
+| open_interest_usd | 12166346.0 |
+| volumen_24h_usd | 3672074.0 |
+| oi_var_7d_pct | -5.17 |
+| oi_var_30d_pct | 1.29 |
 | fuente | Hyperliquid (un solo mercado, no agregado) |
 
 ### SUI familia valoracion_relativa: no activa · 1 cumplidas, 4 con fuente (4 en total)
@@ -598,49 +600,49 @@ Fuente de precio: Hyperliquid, perpetuo (no es precio spot). Datos desde 2024-12
 
 | Dato | Valor |
 |---|---|
-| precio_referencia_usd | 66.56 |
-| precio_referencia_fecha | 2026-12-19 |
+| precio_referencia_usd | 67.2 |
+| precio_referencia_fecha | 2026-12-20 |
 | dato_diario_al_dia | True |
-| cierre_semanal_usd | 61.45 |
-| cierre_semanal_fecha | 2026-12-13 |
-| semanas_desde_maximo | 12 |
-| caida_desde_maximo_pct | -34.46 |
-| rebote_desde_minimo_pct | 0.0 |
+| cierre_semanal_usd | 67.2 |
+| cierre_semanal_fecha | 2026-12-20 |
+| semanas_desde_maximo | 13 |
+| caida_desde_maximo_pct | -28.31 |
+| rebote_desde_minimo_pct | 9.37 |
 
-Techo ratio/BTC: percentil 99.5 (umbral 80) → SUPERA
+Techo ratio/BTC: percentil 99.7 (umbral 80) → SUPERA
 
 ### HYPE tendencia
 
 | Dato | Valor |
 |---|---|
-| fecha_ultimo_dato | 2026-12-19 |
-| fecha_ultimo_cierre_semanal | 2026-12-13 |
-| precio_referencia_usd | 66.56 |
-| cierre_semanal_usd | 61.45 |
-| var_semanal_pct | -1.53 |
-| var_7d_pct | 12.3 |
-| var_30d_pct | -0.27 |
-| sma50d | 67.65 |
-| sma200d | 71.27 |
+| fecha_ultimo_dato | 2026-12-20 |
+| fecha_ultimo_cierre_semanal | 2026-12-20 |
+| precio_referencia_usd | 67.2 |
+| cierre_semanal_usd | 67.2 |
+| var_semanal_pct | 9.37 |
+| var_7d_pct | 9.37 |
+| var_30d_pct | 10.23 |
+| sma50d | 67.23 |
+| sma200d | 71.23 |
 | sma50d_sobre_sma200d | False |
-| sma20w | 74.6 |
-| ema21w | 70.21 |
+| sma20w | 75.33 |
+| ema21w | 69.94 |
 | sma200w | SIN DATO |
 | cierre_sobre_sma20w | False |
-| rsi14_diario | 54.95 |
-| rsi14_semanal | 45.37 |
-| macd_semanal | 1.7 |
-| macd_semanal_senal | 5.47 |
+| rsi14_diario | 56.05 |
+| rsi14_semanal | 49.24 |
+| macd_semanal | 1.31 |
+| macd_semanal_senal | 4.64 |
 | ultimo_cierre_mensual_fecha | 2026-11-30 |
 | ultimo_cierre_mensual_usd | 68.05 |
 | var_mensual_pct | -22.61 |
 | ultimo_cierre_anual_fecha | 2025-12-31 |
 | ultimo_cierre_anual_usd | 25.45 |
 | var_anual_pct | 5.77 |
-| precio_spot_contraste_usd | 66.47 |
+| precio_spot_contraste_usd | 66.14 |
 | precio_spot_contraste_fuente | Hyperliquid spot |
 
-ultimos_30_cierres_semanales: 2026-05-24 = 62.74, 2026-05-31 = 72.05, 2026-06-07 = 59.75, 2026-06-14 = 63.92, 2026-06-21 = 66.9, 2026-06-28 = 61.4, 2026-07-05 = 71.33, 2026-07-12 = 67.29, 2026-07-19 = 61.11, 2026-07-26 = 59.59, 2026-08-02 = 52.53, 2026-08-09 = 53.83, 2026-08-16 = 57.1, 2026-08-23 = 82.37, 2026-08-30 = 79.99, 2026-09-06 = 87.94, 2026-09-13 = 77.26, 2026-09-20 = 93.75, 2026-09-27 = 91.72, 2026-10-04 = 90.57, 2026-10-11 = 86.65, 2026-10-18 = 78.81, 2026-10-25 = 76.22, 2026-11-01 = 87.84, 2026-11-08 = 74.44, 2026-11-15 = 68.08, 2026-11-22 = 63.04, 2026-11-29 = 65.92, 2026-12-06 = 62.4, 2026-12-13 = 61.45
+ultimos_30_cierres_semanales: 2026-05-31 = 72.05, 2026-06-07 = 59.75, 2026-06-14 = 63.92, 2026-06-21 = 66.9, 2026-06-28 = 61.4, 2026-07-05 = 71.33, 2026-07-12 = 67.29, 2026-07-19 = 61.11, 2026-07-26 = 59.59, 2026-08-02 = 52.53, 2026-08-09 = 53.83, 2026-08-16 = 57.1, 2026-08-23 = 82.37, 2026-08-30 = 79.99, 2026-09-06 = 87.94, 2026-09-13 = 77.26, 2026-09-20 = 93.75, 2026-09-27 = 91.72, 2026-10-04 = 90.57, 2026-10-11 = 86.65, 2026-10-18 = 78.81, 2026-10-25 = 76.22, 2026-11-01 = 87.84, 2026-11-08 = 74.44, 2026-11-15 = 68.08, 2026-11-22 = 63.04, 2026-11-29 = 65.92, 2026-12-06 = 62.4, 2026-12-13 = 61.45, 2026-12-20 = 67.2
 
 ultimos_24_cierres_mensuales: 2024-12-31 = 24.06, 2025-01-31 = 26.92, 2025-02-28 = 19.94, 2025-03-31 = 13.01, 2025-04-30 = 20.03, 2025-05-31 = 32.7, 2025-06-30 = 39.57, 2025-07-31 = 40.83, 2025-08-31 = 44.28, 2025-09-30 = 45.25, 2025-10-31 = 43.7, 2025-11-30 = 31.95, 2025-12-31 = 25.45, 2026-01-31 = 30.98, 2026-02-28 = 31.2, 2026-03-31 = 36.59, 2026-04-30 = 39.69, 2026-05-31 = 72.05, 2026-06-30 = 65.01, 2026-07-31 = 52.5, 2026-08-31 = 84.17, 2026-09-30 = 90.94, 2026-10-31 = 87.93, 2026-11-30 = 68.05
 
@@ -652,19 +654,19 @@ ultimos_10_cierres_anuales: 2024-12-31 = 24.06, 2025-12-31 = 25.45
 |---|---|
 | maximo_cierre_semanal_usd | 93.75 |
 | fecha_maximo | 2026-09-20 |
-| semanas_desde_maximo | 12 |
+| semanas_desde_maximo | 13 |
 | minimo_tras_maximo_usd | 61.45 |
 | fecha_minimo | 2026-12-13 |
-| caida_desde_maximo_pct | -34.46 |
-| rebote_desde_minimo_pct | 0.0 |
+| caida_desde_maximo_pct | -28.31 |
+| rebote_desde_minimo_pct | 9.37 |
 
 ### HYPE ratio_btc
 
 | Dato | Valor |
 |---|---|
-| ratio_btc | 0.001413976946646 |
-| percentil_52s | 99.5 |
-| percentil_desde_listado | 99.7 |
+| ratio_btc | 0.001450751676284 |
+| percentil_52s | 99.7 |
+| percentil_desde_listado | 99.9 |
 | minimo_52s | 0.0002377472471846 |
 | maximo_52s | 0.001452539501026 |
 
@@ -672,25 +674,25 @@ ultimos_10_cierres_anuales: 2024-12-31 = 24.06, 2025-12-31 = 25.45
 
 | Dato | Valor |
 |---|---|
-| tvl_usd | 2268673678.0 |
-| tvl_fecha | 2026-12-19 |
-| tvl_usd_var_90d_pct | -14.99 |
-| tvl_nativo_var_90d_pct | 19.74 |
+| tvl_usd | 2248605868.0 |
+| tvl_fecha | 2026-12-20 |
+| tvl_usd_var_90d_pct | -14.92 |
+| tvl_nativo_var_90d_pct | 19.19 |
 | tvl_fuente | DefiLlama Hyperliquid L1 |
-| fees_media_7d_usd | 2902618.0 |
-| fees_var_vs_30d_previos_pct | -30.31 |
+| fees_media_7d_usd | 3014134.0 |
+| fees_var_vs_30d_previos_pct | -26.35 |
 | fees_fuente | DefiLlama protocolo hyperliquid-perps |
-| ingresos_media_7d_usd | 2201464.0 |
-| ingresos_var_vs_30d_previos_pct | -31.31 |
+| ingresos_media_7d_usd | 2281398.0 |
+| ingresos_var_vs_30d_previos_pct | -27.62 |
 | ingresos_fuente | DefiLlama protocolo hyperliquid-perps |
-| mcap_usd | 15633891268.0 |
-| fdv_usd | 62988593468.0 |
-| oferta_circulante | 235324261.0 |
+| mcap_usd | 15513516938.0 |
+| fdv_usd | 62513136792.0 |
+| oferta_circulante | 235282506.0 |
 | fdv_sobre_mcap | 4.03 |
-| mcap_var_30d_pct | 0.21 |
+| mcap_var_30d_pct | 16.09 |
 | valoracion_base | ingresos del protocolo |
-| mcap_sobre_base_anualizada | 19.5 |
-| mcap_sobre_base_percentil_365d | 54.0 |
+| mcap_sobre_base_anualizada | 18.6 |
+| mcap_sobre_base_percentil_365d | 43.3 |
 | mcap_sobre_base_min_365d | 6.5 |
 | mcap_sobre_base_max_365d | 39.8 |
 | mercado_fuente | CoinGecko |
@@ -699,14 +701,14 @@ ultimos_10_cierres_anuales: 2024-12-31 = 24.06, 2025-12-31 = 25.45
 
 | Dato | Valor |
 |---|---|
-| funding_medio_7d_pct_hora | 0.000998 |
+| funding_medio_7d_pct_hora | 0.00099 |
 | funding_medio_7d_anualizado_pct | 8.7 |
-| funding_medio_14d_pct_hora | 0.00092 |
+| funding_medio_14d_pct_hora | 0.000935 |
 | horas_funding_negativo_7d | 15 |
-| open_interest_usd | 1249025980.0 |
-| volumen_24h_usd | 189804868.0 |
-| oi_var_7d_pct | 10.72 |
-| oi_var_30d_pct | 1.7 |
+| open_interest_usd | 1267895630.0 |
+| volumen_24h_usd | 279179285.0 |
+| oi_var_7d_pct | 12.75 |
+| oi_var_30d_pct | 21.81 |
 | fuente | Hyperliquid (un solo mercado, no agregado) |
 
 ### HYPE familia valoracion_relativa: ACTIVA · 2 cumplidas, 4 con fuente (4 en total)
@@ -733,49 +735,49 @@ Fuente de precio: Hyperliquid, perpetuo (no es precio spot). Datos desde 2025-07
 
 | Dato | Valor |
 |---|---|
-| precio_referencia_usd | 0.002903 |
-| precio_referencia_fecha | 2026-12-19 |
+| precio_referencia_usd | 0.002804 |
+| precio_referencia_fecha | 2026-12-20 |
 | dato_diario_al_dia | True |
-| cierre_semanal_usd | 0.002422 |
-| cierre_semanal_fecha | 2026-12-13 |
-| semanas_desde_maximo | 65 |
-| caida_desde_maximo_pct | -69.82 |
-| rebote_desde_minimo_pct | 68.43 |
+| cierre_semanal_usd | 0.002804 |
+| cierre_semanal_fecha | 2026-12-20 |
+| semanas_desde_maximo | 66 |
+| caida_desde_maximo_pct | -65.05 |
+| rebote_desde_minimo_pct | 94.99 |
 
-Techo ratio/BTC: percentil 95.3 (umbral 80) → SUPERA
+Techo ratio/BTC: percentil 94.0 (umbral 80) → SUPERA
 
 ### PUMP tendencia
 
 | Dato | Valor |
 |---|---|
-| fecha_ultimo_dato | 2026-12-19 |
-| fecha_ultimo_cierre_semanal | 2026-12-13 |
-| precio_referencia_usd | 0.002903 |
-| cierre_semanal_usd | 0.002422 |
-| var_semanal_pct | 2.24 |
-| var_7d_pct | 23.06 |
-| var_30d_pct | 9.67 |
-| sma50d | 0.0029093 |
-| sma200d | 0.0031124 |
+| fecha_ultimo_dato | 2026-12-20 |
+| fecha_ultimo_cierre_semanal | 2026-12-20 |
+| precio_referencia_usd | 0.002804 |
+| cierre_semanal_usd | 0.002804 |
+| var_semanal_pct | 15.77 |
+| var_7d_pct | 15.77 |
+| var_30d_pct | 15.53 |
+| sma50d | 0.0028813 |
+| sma200d | 0.0031176 |
 | sma50d_sobre_sma200d | False |
-| sma20w | 0.0037666 |
-| ema21w | 0.0032915 |
+| sma20w | 0.0038026 |
+| ema21w | 0.0032472 |
 | sma200w | SIN DATO |
 | cierre_sobre_sma20w | False |
-| rsi14_diario | 59.54 |
-| rsi14_semanal | 42.41 |
-| macd_semanal | -1.1463e-05 |
-| macd_semanal_senal | 0.00028775 |
+| rsi14_diario | 55.79 |
+| rsi14_semanal | 45.79 |
+| macd_semanal | -4.5571e-05 |
+| macd_semanal_senal | 0.00022108 |
 | ultimo_cierre_mensual_fecha | 2026-11-30 |
 | ultimo_cierre_mensual_usd | 0.002808 |
 | var_mensual_pct | -33.22 |
 | ultimo_cierre_anual_fecha | 2025-12-31 |
 | ultimo_cierre_anual_usd | 0.001914 |
 | var_anual_pct | SIN DATO |
-| precio_spot_contraste_usd | 0.002879 |
+| precio_spot_contraste_usd | 0.002751 |
 | precio_spot_contraste_fuente | Kraken |
 
-ultimos_30_cierres_semanales: 2026-05-24 = 0.001737, 2026-05-31 = 0.0018, 2026-06-07 = 0.001527, 2026-06-14 = 0.001575, 2026-06-21 = 0.001465, 2026-06-28 = 0.001438, 2026-07-05 = 0.001631, 2026-07-12 = 0.001462, 2026-07-19 = 0.002001, 2026-07-26 = 0.002018, 2026-08-02 = 0.002086, 2026-08-09 = 0.002675, 2026-08-16 = 0.00267, 2026-08-23 = 0.005231, 2026-08-30 = 0.004474, 2026-09-06 = 0.004025, 2026-09-13 = 0.00347, 2026-09-20 = 0.004232, 2026-09-27 = 0.005164, 2026-10-04 = 0.006526, 2026-10-11 = 0.005634, 2026-10-18 = 0.004164, 2026-10-25 = 0.004231, 2026-11-01 = 0.004193, 2026-11-08 = 0.003526, 2026-11-15 = 0.00297, 2026-11-22 = 0.002601, 2026-11-29 = 0.00267, 2026-12-06 = 0.002369, 2026-12-13 = 0.002422
+ultimos_30_cierres_semanales: 2026-05-31 = 0.0018, 2026-06-07 = 0.001527, 2026-06-14 = 0.001575, 2026-06-21 = 0.001465, 2026-06-28 = 0.001438, 2026-07-05 = 0.001631, 2026-07-12 = 0.001462, 2026-07-19 = 0.002001, 2026-07-26 = 0.002018, 2026-08-02 = 0.002086, 2026-08-09 = 0.002675, 2026-08-16 = 0.00267, 2026-08-23 = 0.005231, 2026-08-30 = 0.004474, 2026-09-06 = 0.004025, 2026-09-13 = 0.00347, 2026-09-20 = 0.004232, 2026-09-27 = 0.005164, 2026-10-04 = 0.006526, 2026-10-11 = 0.005634, 2026-10-18 = 0.004164, 2026-10-25 = 0.004231, 2026-11-01 = 0.004193, 2026-11-08 = 0.003526, 2026-11-15 = 0.00297, 2026-11-22 = 0.002601, 2026-11-29 = 0.00267, 2026-12-06 = 0.002369, 2026-12-13 = 0.002422, 2026-12-20 = 0.002804
 
 ultimos_24_cierres_mensuales: 2025-07-31 = 0.002507, 2025-08-31 = 0.003366, 2025-09-30 = 0.005952, 2025-10-31 = 0.004613, 2025-11-30 = 0.002944, 2025-12-31 = 0.001914, 2026-01-31 = 0.002694, 2026-02-28 = 0.001923, 2026-03-31 = 0.001676, 2026-04-30 = 0.001776, 2026-05-31 = 0.0018, 2026-06-30 = 0.001416, 2026-07-31 = 0.002071, 2026-08-31 = 0.004457, 2026-09-30 = 0.005934, 2026-10-31 = 0.004205, 2026-11-30 = 0.002808
 
@@ -787,19 +789,19 @@ ultimos_10_cierres_anuales: 2025-12-31 = 0.001914
 |---|---|
 | maximo_cierre_semanal_usd | 0.008024 |
 | fecha_maximo | 2025-09-14 |
-| semanas_desde_maximo | 65 |
+| semanas_desde_maximo | 66 |
 | minimo_tras_maximo_usd | 0.001438 |
 | fecha_minimo | 2026-06-28 |
-| caida_desde_maximo_pct | -69.82 |
-| rebote_desde_minimo_pct | 68.43 |
+| caida_desde_maximo_pct | -65.05 |
+| rebote_desde_minimo_pct | 94.99 |
 
 ### PUMP ratio_btc
 
 | Dato | Valor |
 |---|---|
-| ratio_btc | 6.167400499e-08 |
-| percentil_52s | 95.3 |
-| percentil_desde_listado | 95.5 |
+| ratio_btc | 6.052983707018e-08 |
+| percentil_52s | 94.0 |
+| percentil_desde_listado | 94.5 |
 | minimo_52s | 1.981320105183e-08 |
 | maximo_52s | 7.542694925441e-08 |
 
@@ -807,20 +809,20 @@ ultimos_10_cierres_anuales: 2025-12-31 = 0.001914
 
 | Dato | Valor |
 |---|---|
-| fees_media_7d_usd | 1042795.0 |
-| fees_var_vs_30d_previos_pct | -10.71 |
+| fees_media_7d_usd | 1023873.0 |
+| fees_var_vs_30d_previos_pct | -11.57 |
 | fees_fuente | DefiLlama protocolo pump.fun |
-| ingresos_media_7d_usd | 784293.0 |
-| ingresos_var_vs_30d_previos_pct | -8.29 |
+| ingresos_media_7d_usd | 773003.0 |
+| ingresos_var_vs_30d_previos_pct | -9.07 |
 | ingresos_fuente | DefiLlama protocolo pump.fun |
-| mcap_usd | 1002831966.0 |
-| fdv_usd | 2350428729.0 |
-| oferta_circulante | 348163857012.0 |
+| mcap_usd | 957563449.0 |
+| fdv_usd | 2244837646.0 |
+| oferta_circulante | 348026225887.0 |
 | fdv_sobre_mcap | 2.34 |
-| mcap_var_30d_pct | -14.49 |
+| mcap_var_30d_pct | 22.63 |
 | valoracion_base | ingresos del protocolo |
-| mcap_sobre_base_anualizada | 3.5 |
-| mcap_sobre_base_percentil_365d | 92.8 |
+| mcap_sobre_base_anualizada | 3.4 |
+| mcap_sobre_base_percentil_365d | 90.9 |
 | mcap_sobre_base_min_365d | 1.2 |
 | mcap_sobre_base_max_365d | 4.1 |
 | mercado_fuente | CoinGecko |
@@ -833,10 +835,10 @@ ultimos_10_cierres_anuales: 2025-12-31 = 0.001914
 | funding_medio_7d_anualizado_pct | 10.9 |
 | funding_medio_14d_pct_hora | 0.001233 |
 | horas_funding_negativo_7d | 0 |
-| open_interest_usd | 50648559.0 |
-| volumen_24h_usd | 6793818.0 |
-| oi_var_7d_pct | 23.79 |
-| oi_var_30d_pct | 32.98 |
+| open_interest_usd | 46295973.0 |
+| volumen_24h_usd | 7473025.0 |
+| oi_var_7d_pct | 6.75 |
+| oi_var_30d_pct | 43.78 |
 | fuente | Hyperliquid (un solo mercado, no agregado) |
 
 ### PUMP familia valoracion_relativa: ACTIVA · 2 cumplidas, 4 con fuente (4 en total)
@@ -863,15 +865,15 @@ ultimos_10_cierres_anuales: 2025-12-31 = 0.001914
 | bono_10a_pct | 4.99 | 2026-12-17 | -2.16 | FRED DGS10 |
 | dolar_amplio_fed_no_es_dxy | 125.16 | 2026-12-11 | 2.49 | FRED DTWEXBGS |
 | m2_eeuu_no_es_global_mm_usd | 23489.1 | 2026-11-02 | 0.83 | FRED WM2NS |
-| stablecoins_total_usd | 278969630369.0 | 2026-12-20 | -1.27 | DefiLlama |
+| stablecoins_total_usd | 279104129727.0 | 2026-12-21 | -0.9 | DefiLlama |
 
 ### Sentimiento
 
 | Dato | Valor |
 |---|---|
-| valor | 13.0 |
-| fecha | 2026-12-20 |
-| dias_seguidos_miedo_extremo | 38 |
+| valor | 14.0 |
+| fecha | 2026-12-21 |
+| dias_seguidos_miedo_extremo | 39 |
 | fuente | alternative.me |
 
 ## Eventos de calibración
